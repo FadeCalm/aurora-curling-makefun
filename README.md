@@ -1,5 +1,9 @@
 # Aurora Curling — Frostline Club
 
+[![make.fun bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/FadeCalm/aurora-curling-makefun/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/FadeCalm/aurora-curling-makefun/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+
 An original top-down curling game that plays offline in a desktop browser
 from its own static files. You skip the Crimson stones against the Azure AI
 over 4 ends, 6 stones per team per end.
